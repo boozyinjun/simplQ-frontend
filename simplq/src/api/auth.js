@@ -32,7 +32,7 @@ const getAuthHeaderValue = async (auth) => {
 /**
  * A hook to access the makeAuthedRequest function.
  *
- * @returns — makeAuthedRequest async request
+ * @returns  makeAuthedRequest async request
  */
 const useMakeAuthedRequest = () => {
   const auth = useAuth0();
