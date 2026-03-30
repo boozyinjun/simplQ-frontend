@@ -30,7 +30,7 @@ export default () => {
   };
 
   const handleError = (err) => {
-    dispatch(setErrorPopupMessage('An error occured, more details can be found in the console'));
+    dispatch(setErrorPopupMessage('An error occurred, more details can be found in the console'));
     console.error(err);
   };
 
